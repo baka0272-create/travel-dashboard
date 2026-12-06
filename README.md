@@ -87,3 +87,7 @@ npm run build   # writes assets/app.js
 ## Not included
 
 Real reservation numbers, seats, booking emails, names, amounts paid, brand logos and character images, API keys and private endpoints are not in this repo. Weather and exchange rates are static sample values, not live data.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
